@@ -2,7 +2,11 @@
 
 ## setup
 
+The dotfiles installer initializes submodules on both fresh installs and updates.
+To set up skills directly in an existing checkout, run:
+
 ```bash
+git -C ~/.dotfiles submodule update --init --recursive
 ~/.dotfiles/codex/codex.config.sh
 ```
 
