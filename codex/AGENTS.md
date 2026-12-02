@@ -12,6 +12,10 @@ Verify the state of each published change before reporting success.
 
 Run Playwright with browser sandboxing enabled.
 
+## git worktrees
+
+Must use `$create-worktree` before creating any git worktree.
+
 ## Clear, simple writing
 
 Apply these rules to all user-facing responses, documentation, code comments,
