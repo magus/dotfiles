@@ -10,32 +10,6 @@
   ; pager = delta --dark --show-syntax-themes
   ignorecase = false
 
-[alias]
-  # cherey pick faster
-  cp = cherry-pick
-  cpn = cherry-pick -n
-  # View current working tree status
-  s = status -sb
-  # Cherry pick specific chunks for add
-  a = add -p
-
-  # Diff
-  d = diff --staged
-  kdiff = difftool --no-symlinks --dir-diff
-  kd = difftool --no-symlinks --dir-diff --staged
-
-  # Undo a 'git push'
-  undopush = push -f origin HEAD^:master
-
-  # https://bitbucket.org/tpettersen/git-aliases/src/
-  alias = "!f() { \
-            if [ \"$#\" -ne 2 ]; then { \
-              echo >&2 \"Usage: git alias <name> <command>\"; \
-              exit 1; \
-            }fi; \
-            git config --global alias.\"$1\" \"$2\"; \
-          }; f"
-
 # so much color
 [color]
   # use colors in git output where capable

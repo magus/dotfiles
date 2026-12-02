@@ -1,0 +1,10 @@
+#!/bin/sh
+
+cat <<'HELP'
+git runs `~/.dotfiles/bin/git-<name>` when you type `git <name>`
+HELP
+
+case "$#" in
+  0) exit 0 ;;
+  *) exit 1 ;;
+esac

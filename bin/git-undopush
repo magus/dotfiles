@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Force-push the parent of HEAD to master on origin.
+exec git push -f origin HEAD^:master "$@"
