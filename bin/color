@@ -7,12 +7,14 @@ usage() {
   stderr "Usage: color [-f] [-n] <color> [style ...] <text>"
   stderr
   stderr "Options:"
+  stderr "  -p, --preview            Show a copyable command in each color and style"
   stderr "  -f, --force              Force color output"
   stderr "  -n, --newline            Print newline after text"
   stderr "  -v, --verbose            Show verbose output"
   stderr "  -h, --help               Display this help message"
   stderr
   stderr "Examples:"
+  stderr "  color --preview"
   stderr "  color red bold \"error\""
   stderr "  color yellow underline \"warning\""
   stderr "  color black bright_red underline bold git l some other stuff \"hi\""
@@ -22,9 +24,71 @@ usage() {
   stderr "  black red green yellow blue magenta cyan white"
   stderr "Bright:"
   stderr "  bright_black bright_red bright_green bright_yellow bright_blue bright_magenta bright_cyan bright_white"
+  stderr "  gray and grey are aliases for bright_black."
   stderr "Styles:"
   stderr "  bold dim underline"
   exit 1
+}
+
+print_preview() {
+  local base_list=(black red green yellow blue magenta cyan white)
+  local color_list=("${base_list[@]}" "${base_list[@]/#/bright_}")
+  local single_style_list=(bold dim underline)
+  local combined_style_list=("bold dim" "bold underline" "dim underline" "bold dim underline")
+  local style_list=("${single_style_list[@]}" "${combined_style_list[@]}")
+  local style_code_list=()
+  local name style token codes foreground i
+
+  printf 'printf "Aa09"\n\n'
+  for name in "${color_list[@]}"; do
+    print_sample "$name" "$(to_sgr_code "$name")"
+  done
+
+  printf '\n'
+  for style in "${style_list[@]}"; do
+    if [[ $style == "${combined_style_list[0]}" ]]; then
+      printf '\n'
+    fi
+
+    codes=""
+    for token in $style; do
+      codes+=";$(to_sgr_code "$token")"
+    done
+    codes=${codes#;}
+    style_code_list+=("$codes")
+
+    print_sample "$style" "$codes"
+  done
+
+  for name in "${color_list[@]}"; do
+    printf '\n'
+    foreground=$(to_sgr_code "$name")
+
+    for i in "${!style_list[@]}"; do
+      print_sample "$name ${style_list[i]}" "$foreground;${style_code_list[i]}"
+    done
+  done
+}
+
+print_sample() {
+  local name="" bold="" dim="" underline="" token
+  local token_list
+  read -r -a token_list <<< "$1"
+
+  for token in "${token_list[@]}"; do
+    case "$token" in
+      bold) bold=$token ;;
+      dim) dim=$token ;;
+      underline) underline=$token ;;
+      *) name=$token ;;
+    esac
+  done
+
+  # Leave room for bright_magenta and each optional style.
+  $enable_color && sgr "$2"
+  printf 'color %-14s %-4s %-3s %-9s "Aa09"' "$name" "$bold" "$dim" "$underline"
+  $enable_color && sgr 0
+  printf '\n'
 }
 
 stderr() {
@@ -71,11 +135,16 @@ elif [[ ! -t 1 && -z "$FORCE_COLOR" ]]; then
   enable_color=false
 fi
 
+preview=false
 newline=false
 verbose=false
 
 while [[ "$#" -gt 0 ]]; do
   case "$1" in
+    -p|--preview)
+      preview=true
+      shift
+      ;;
     -f|--force)
       enable_color=true
       shift
@@ -101,6 +170,11 @@ while [[ "$#" -gt 0 ]]; do
       ;;
   esac
 done
+
+if $preview; then
+  print_preview
+  exit
+fi
 
 # now $@ is: <color/style...> <text...>
 # ensure there is at least one code and text
