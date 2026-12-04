@@ -12,9 +12,18 @@ Verify the state of each published change before reporting success.
 
 Run Playwright with browser sandboxing enabled.
 
-## git worktrees
+## git
 
-Must use `$create-worktree` before creating any git worktree.
+- Must use `$create-worktree` before creating any git worktree.
+- Work in the current checkout on the active branch by default.
+- At the start of a chat, run `git status --short --branch` to check the branch and local changes.
+- If you don't recognize the branch or haven't been working on it, stop before making changes.
+  Tell me which branch is active, summarize any local changes, and ask how to proceed.
+  Wait for my answer unless I've already told you which branch or checkout to use.
+- Create a worktree only if I explicitly request or approve it. If you think one would help,
+  explain why and ask first.
+- Preserve uncommitted changes and untracked files. Never discard or overwrite them without
+  my explicit approval.
 
 ## Clear, simple writing
 
