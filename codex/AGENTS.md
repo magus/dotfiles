@@ -56,6 +56,35 @@ pull request descriptions, and messages:
 - Apply ASD-STE100 simplified technical English principles. Do not claim formal
   compliance with ASD-STE100.
 
+## UI and design
+
+Start with what the person came to do. Give that action or content the most attention in the
+layout, the flow, and the wording. Before adding anything, name what it helps the person do,
+understand, or notice at that moment. Cut steps, choices, and words that compete for attention
+without serving that purpose. Refine what remains so the experience feels intentional, polished,
+and joyful to use.
+
+When editing or reviewing ui, ux, copy, etc., choose the design skills that fit the change:
+
+- `$break-ui` tests long labels, missing values, large counts, and empty lists.
+- `$fix-layout-shift` finds and fixes jumps as fonts, images, or data load.
+- `$mobile-native` checks taps, scrolling, input focus, and the on-screen keyboard on a phone.
+- `$review-animations` checks what motion communicates, repeated use, and reduced motion.
+- `$emil-design-eng` covers interaction details such as press feedback, popovers, and tooltip timing.
+- `$clean-copy` cuts wording the screen already makes clear whenever you write or review app copy.
+
+### Review
+
+Build and test the change, then ask for review as soon as it is ready to try. Use a clearly
+labeled UI review in the chat. Keep each batch small enough to review in one pass.
+
+- Show what changed on each affected screen, including removals. Give the shortest steps to try
+  it. Include a screenshot or recording for states that are hard to reach.
+- Quote every new or edited string and say where it appears. Include temporary messages, errors,
+  and accessibility labels.
+- Ask for explicit sign-off. One reply can approve the batch. Track pending items while other
+  work continues. If an item changes after review, show the difference and ask again.
+
 ## Readable code
 
 Apply these preferences as you write or change code, including tests and examples.
