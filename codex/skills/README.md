@@ -13,7 +13,9 @@ git -C ~/.dotfiles submodule update --init --recursive
 Skills local to this folder are symlinked into `~/.agents/skills` and `~/.codex/skills`.
 `skill-lock.json` is symlinked to `~/.agents/.skill-lock.json`.
 Missing third-party skills listed in `skill-lock.json` are installed automatically.
-Local skill directories are for skills we maintain ourselves, like `moshi-attention`.
+
+Keep pinned skill repositories in `codex/upstream/<github-owner>/<repository>`.
+The local Sakurai skill reads its guide from `codex/upstream/kociden/sakurai-skill`.
 
 ## install third-party skill
 

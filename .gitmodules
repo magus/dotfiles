@@ -4,6 +4,9 @@
 [submodule "libs/z"]
 	path = libs/z
 	url = https://github.com/rupa/z.git
-[submodule "codex/skills/sakurai/upstream"]
-	path = codex/skills/sakurai-game-dev/.upstream
+[submodule "codex/upstream/kociden/sakurai-skill"]
+	path = codex/upstream/kociden/sakurai-skill
 	url = https://github.com/kociden/sakurai-skill.git
+[submodule "codex/upstream/emilkowalski/skills"]
+	path = codex/upstream/emilkowalski/skills
+	url = https://github.com/emilkowalski/skills.git

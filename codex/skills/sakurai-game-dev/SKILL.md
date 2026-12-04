@@ -11,8 +11,9 @@ description: >-
 
 # Sakurai Game Dev
 
-Read [the upstream guide](.upstream/skills/sakurai/SKILL.md). It summarizes Sakurai's video series
-and gives workflows for planning a game, reviewing a design, and improving game feel. Follow its
+Read the guide at `~/.dotfiles/codex/upstream/kociden/sakurai-skill/skills/sakurai/SKILL.md`.
+It summarizes Sakurai's video series and gives workflows for planning a game, reviewing a design,
+and improving game feel. Follow its
 links relative to the upstream guide. Read the topic notes relevant to the user's question.
 
 Draw on as much of the guide as the task warrants. Combine ideas when they help explain a design
