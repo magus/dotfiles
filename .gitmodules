@@ -10,3 +10,6 @@
 [submodule "codex/upstream/emilkowalski/skills"]
 	path = codex/upstream/emilkowalski/skills
 	url = https://github.com/emilkowalski/skills.git
+[submodule "codex/upstream/ibelick/skills"]
+	path = codex/upstream/ibelick/skills
+	url = https://github.com/ibelick/skills.git
