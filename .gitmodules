@@ -13,3 +13,6 @@
 [submodule "codex/upstream/ibelick/skills"]
 	path = codex/upstream/ibelick/skills
 	url = https://github.com/ibelick/skills.git
+[submodule "codex/upstream/jakubkrehel/make-interfaces-feel-better"]
+	path = codex/upstream/jakubkrehel/make-interfaces-feel-better
+	url = https://github.com/jakubkrehel/make-interfaces-feel-better.git
