@@ -115,6 +115,9 @@ chflags nohidden ~/Library
 # Show the /Volumes folder
 sudo chflags nohidden /Volumes
 
+# Hide desktop widgets (Desktop & Dock > Widgets > Show Widgets > On Desktop)
+defaults write com.apple.WindowManager StandardHideWidgets -bool true
+
 # Set the icon size of Dock items to 36 pixels
 defaults write com.apple.dock tilesize -int 36
 # Auto hide dock
