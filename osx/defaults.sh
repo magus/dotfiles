@@ -126,7 +126,6 @@ defaults write com.apple.dock autohide -bool true
 defaults write com.apple.dock persistent-apps -array
 
 # Hot corners
-# Possible values:
 #  0: no-op
 #  2: Mission Control
 #  3: Show application windows
@@ -136,6 +135,9 @@ defaults write com.apple.dock persistent-apps -array
 #  7: Dashboard
 # 10: Put display to sleep
 # 11: Launchpad
+# 12: Notification Center
+# 13: Lock Screen
+# 14: Quick Note
 # Top left screen corner → Show application windows
 defaults write com.apple.dock wvous-tl-corner -int 3
 defaults write com.apple.dock wvous-tl-modifier -int 0
