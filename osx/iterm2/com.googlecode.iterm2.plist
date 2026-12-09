@@ -1725,5 +1725,7 @@
 	<integer>0</integer>
 	<key>NSQuitAlwaysKeepsWindows</key>
 	<true/>
+	<key>GenerativeAIAllowed</key>
+	<false/>
 </dict>
 </plist>
