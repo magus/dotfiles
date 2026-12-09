@@ -11,16 +11,6 @@ Settings
     - ~/code
     - ~/github
 
-  Trackpad
-    Point & Click
-    - Tracking speed: 6
-    - Click: Medium
-    - Tap to click: Enabled
-
-    More Gestures
-    - Swipe between pages: Swipe with Two or Three fingers
-    - Swipe between full-screen applications: Swipe Left or Right with Four fingers
-
 Install Chrome
 
   https://www.google.com/chrome/
