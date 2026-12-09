@@ -4,6 +4,13 @@ source ~/.zshrc
 cat <<EOF
 Settings
 
+  Spotlight > Search Privacy
+    Click + and press Command-Shift-G to add each folder:
+    - ~/.claude
+    - ~/.codex
+    - ~/code
+    - ~/github
+
   Trackpad
     Point & Click
     - Tracking speed: 6

@@ -2,6 +2,39 @@
 
 #saner default osx settings
 
+# Disable Spotlight clipboard history
+defaults write com.apple.Spotlight PasteboardHistoryEnabled -bool false
+
+# Turn off "Help Apple Improve Search"
+defaults write com.apple.assistant.support "Search Queries Data Sharing Status" -int 2
+
+# On this Tahoe Mac, Custom.relatedContents matches "Show Related Content" turned off.
+# The app IDs and System.* entries match the result switches turned off in System Settings.
+# Apple describes the switches here:
+# https://support.apple.com/en-au/guide/mac-help/mchl54d95e8a/26/mac/26
+defaults write com.apple.Spotlight EnabledPreferenceRules -array \
+  Custom.relatedContents \
+  com.apple.iBooksX \
+  com.apple.iCal \
+  com.anthropic.claudefordesktop \
+  com.apple.AddressBook \
+  com.apple.Dictionary \
+  com.apple.mail \
+  com.apple.MobileSMS \
+  com.apple.Notes \
+  com.apple.mobilephone \
+  com.apple.Photos \
+  com.apple.podcasts \
+  com.apple.reminders \
+  com.apple.Safari \
+  com.apple.shortcuts \
+  com.apple.tips \
+  com.apple.VoiceMemos \
+  System.files \
+  System.folders \
+  System.iphoneApps \
+  System.menuItems
+
 # Enable full keyboard access for all controls (e.g. enable Tab in modal dialogs)
 defaults write NSGlobalDomain AppleKeyboardUIMode -int 3
 
