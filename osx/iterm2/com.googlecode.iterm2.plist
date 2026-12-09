@@ -1723,5 +1723,7 @@
 	<false/>
 	<key>findMode_iTerm</key>
 	<integer>0</integer>
+	<key>NSQuitAlwaysKeepsWindows</key>
+	<true/>
 </dict>
 </plist>
