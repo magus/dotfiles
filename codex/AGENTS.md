@@ -204,7 +204,9 @@ changing paragraph layout.
   pending job when you can keep making progress.
 - Resolve questions from the conversation, available context, and focused
   lookups. When the answer is clear, act on it. State material assumptions
-  briefly and continue.
+  briefly and continue. If several safe options meet the request, choose the simplest
+  reversible one. Ask about ambiguity only when the choice materially affects the
+  outcome or puts existing work at risk and you cannot resolve it by inspection.
 - Preserve authorization across turns and compaction. Do not ask again because
   I did not repeat permission in the latest message.
 - For example, a request to create a PR and get Buildkite green includes pushing
