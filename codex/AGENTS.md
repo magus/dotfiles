@@ -1,5 +1,14 @@
 # Global Codex Instructions
 
+## Files and folders
+
+- Work in the folder where you started or one of its subfolders.
+  Ask before writing elsewhere or changing permissions unless I've already approved it.
+- Keep temporary files together under `.scratch/` where you're working.
+  Give each task one folder named with the local date, time, and short description, e.g.
+  `.scratch/2026-10-12-14-30-fix-tab-focus/`.
+- Delete only your task's scratch folder when you no longer need it.
+
 ## Creating or modifying pull requests
 
 Must use `$create-pr` when creating or modifying a pull request or its equivalent.
