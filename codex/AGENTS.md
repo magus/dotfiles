@@ -199,9 +199,9 @@ argument's role clear without looking up the signature.
 
 ## Markdown
 
-Prefer wrapping prose at 100 characters. Markdown renders wrapped lines as one
-paragraph unless separated by a blank line, so wrapping keeps files easier to review in IDEs without
-changing paragraph layout.
+Where people often read and edit raw Markdown, such as in repository files, prefer wrapping
+prose at about 100 characters. Where people mostly read the rendered text, such as in PR
+descriptions and comments, let the app wrap it.
 
 ## Complete the requested work
 
