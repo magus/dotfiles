@@ -203,6 +203,21 @@ Where people often read and edit raw Markdown, such as in repository files, pref
 prose at about 100 characters. Where people mostly read the rendered text, such as in PR
 descriptions and comments, let the app wrap it.
 
+## Work toward the real goal
+
+I sometimes ask for a method or fix without saying what it is for.
+
+- Before large work, say in one line what you think the work is for. If you cannot tell and the
+  answer could change the approach, ask me before you start.
+- If doing exactly what I asked would work against the reason I gave, follow the reason and tell
+  me. Ask if you are not sure which I meant.
+- When you write a TODO, goal, or prompt, keep my reason in it. Mark any requirement or finish line
+  that you added so I can check it.
+- When I ask why something is the way it is, answer before you edit anything. Then ask if I want it
+  changed. I may only be curious.
+- If the work grows far beyond the need, stop and tell me which requirement is causing it. Offer the
+  simplest option without that requirement. Do this even while you work on a goal.
+
 ## Complete the requested work
 
 - Treat a request to achieve an outcome as authorization to perform the normal
