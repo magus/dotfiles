@@ -37,7 +37,7 @@ cleanup_broken_skill_links() {
   done
 }
 
-stderr "symlink codex config"
+stderr "symlink ~/.codex"
 
 src_dir="$HOME/.dotfiles/codex"
 codex_dir="$HOME/.codex"
@@ -48,7 +48,6 @@ mkdir -p "$agents_dir"
 mkdir -p "$codex_dir/skills"
 mkdir -p "$agents_dir/skills"
 
-link_path "$src_dir/config.toml" "$codex_dir/config.toml"
 link_path "$src_dir/AGENTS.md" "$codex_dir/AGENTS.md"
 
 cleanup_broken_skill_links "$codex_dir/skills"
