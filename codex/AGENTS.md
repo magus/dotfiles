@@ -66,8 +66,9 @@ When editing or reviewing ui, ux, copy, etc., choose the design skills that fit 
 - `$break-ui` tests long labels, missing values, large counts, and empty lists.
 - `$fix-layout-shift` finds and fixes jumps as fonts, images, or data load.
 - `$mobile-native` checks taps, scrolling, input focus, and the on-screen keyboard on a phone.
-- `$review-animations` checks what motion communicates, repeated use, and reduced motion.
-- `$emil-design-eng` covers interaction details such as press feedback, popovers, and tooltip timing.
+- `$improve-animations` reviews and fixes existing animations. Use `review` to check what they
+  communicate, how they feel with repeated use, and whether they respect reduced motion settings.
+- `$emil-design-eng` covers new animations, press feedback, popovers, and tooltip timing.
 - `$clean-copy` cuts wording the screen already makes clear whenever you write or review app copy.
 
 ### Review
